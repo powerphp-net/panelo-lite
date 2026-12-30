@@ -1,0 +1,5 @@
+@supports (selector(::-webkit-scrollbar)) {
+  .scrollbar {
+    scrollbar-color: unset !important;
+  }
+}

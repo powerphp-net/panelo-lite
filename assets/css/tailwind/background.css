@@ -1,0 +1,15 @@
+@utility bg-1 {
+  background-image: url("./../images/background/bg-01.png");
+
+  @variant dark {
+    background-image: url("./../images/background/bg-01-light.png");
+  }
+}
+
+@utility bg-2 {
+  background-image: url("./../images/background/bg-02.png");
+}
+
+@utility bg-3 {
+  background-image: url("./../images/background/bg-03.png");
+}

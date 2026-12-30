@@ -1,0 +1,85 @@
+.select2-container--default .select2-selection--single {
+  @apply bg-transparent border border-black/5 dark:border-white/17 rounded-13 h-12.25;
+}
+
+.select-two.not-border
+  + .select2-container--default
+  .select2-selection--single {
+  @apply border-0;
+}
+
+.select2-container
+  .select2-selection--single
+  .select2-selection__rendered {
+  @apply pr-3.25 pl-8 h-full flex items-center text-xs leading-4.75 font-bold text-black dark:text-white justify-end;
+}
+
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__arrow {
+  @apply w-3 h-3 bg-cover bg-center bg-no-repeat transition-all ease-linear top-1/2 -translate-y-1/2;
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCAxMiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTkuOTYwNTMgNC40NzQ5OEw2LjcwMDUzIDcuNzM0OThDNi4zMTU1MyA4LjExOTk4IDUuNjg1NTMgOC4xMTk5OCA1LjMwMDUzIDcuNzM0OThMMi4wNDA1MyA0LjQ3NDk4IiBzdHJva2U9IiM5RUEyQjQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=);
+}
+
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__arrow {
+  @apply left-4;
+}
+
+.select2-container--default.select2-container--open
+  .select2-selection--single
+  .select2-selection__arrow {
+  @apply rotate-180;
+}
+
+.select2-container--default.select2-container--open .select2-selection--single {
+  @apply border-danger ring-4 ring-danger/20;
+}
+
+.select2-container--default.select2-container--open.select2-container--below
+  .select2-selection--single,
+.select2-container--default.select2-container--open.select2-container--below
+  .select2-selection--multiple,
+.select2-container--default.select2-container--open.select2-container--above
+  .select2-selection--single,
+.select2-container--default.select2-container--open.select2-container--above
+  .select2-selection--multiple {
+  @apply rounded-13;
+}
+
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__arrow
+  b {
+  @apply hidden;
+}
+
+.select2-container--open .select2-dropdown {
+  @apply p-3 rounded-2xl bg-white dark:bg-dark-10 border border-black/5 dark:border-white/5;
+}
+
+.select2-container--open .select2-dropdown--below {
+  @apply translate-y-4;
+}
+
+.select2-container--open .select2-dropdown--above {
+  @apply -translate-y-4;
+}
+
+.select2-results__options {
+  @apply flex flex-col gap-2;
+}
+
+.select2-results__option {
+  @apply p-2.5 rounded-lg flex justify-end text-xs leading-4.75 font-bold text-black dark:text-white;
+  direction: ltr;
+}
+.select2-container--default .select2-results__option--selected {
+  @apply !bg-danger/10 !text-danger;
+}
+
+.select2-container--default
+  .select2-results__option--highlighted.select2-results__option--selectable {
+  @apply bg-transparent text-black dark:text-white;
+}

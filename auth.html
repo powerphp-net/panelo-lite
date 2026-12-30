@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - Panelo Lite</title>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@1&amp;display=swap">
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body class="bg-black font-plus-jakarta-sans">
+  <div class="app overflow-hidden">
+    <div class="lg:py-2.75 lg:pr-3.5 lg:pl-2.5">
+      <div class="flex flex-wrap -mx-2.5 min-h-screen lg:min-h-[calc(100vh-22px)] relative">
+        <div class="w-full lg:w-1/2 grow-0 shrink-0 basis-auto px-2.5">
+          <div class="bg-white dark:bg-dark-20 lg:rounded-20 w-full h-full p-6 max-lg:px-3">
+            <div class="flex flex-col w-full h-full md:max-w-117.5 mx-auto">
+              <!-- Start Heading -->
+              <div class="flex items-center justify-between gap-3 mb-12">
+                <!-- Start Logo -->
+                <a href="./index.html">
+                  <img src="./assets/images/logo/logo-4.png" alt="logo" width="123" height="39" class="dark:hidden">
+                  <img src="./assets/images/logo/logo-4-light.png" alt="logo" width="123" height="39" class="hidden dark:block">
+                </a>
+                <!-- End Logo -->
+                <!-- Start Btn Back -->
+                <a href="#" class="bg-light-16 py-3.25 px-5 rounded-full text-center text-11 leading-3.5 font-normal text-dark-2 transition-all capitalize hover:bg-info"> go back to site </a>
+                <!-- End Btn Back -->
+              </div>
+              <!-- end Heading -->
+              <div class="my-auto">
+                <div class="text-[27px] leading-8.5 font-semibold text-dark-2 dark:text-white capitalize text-center mb-4.25"> welcome back </div>
+                <p class="w-full max-w-82.25 mx-auto text-13 leading-6 font-normal text-center text-secondary-5 capitalize mb-7.25"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed ddolor sit amet, consectetur adipiscing </p>
+                <!-- Start Tabs -->
+                <ul class="flex ml-15.5">
+                  <li class="group active p-3 pr-15 pb-3.25 pl-8.75 text-sm leading-4.5 font-normal text-secondary-5 relative cursor-pointer -mr-6 z-2 [&.active]:text-dark-2 dark:[&.active]:text-white" data-toggle="tab" data-target="#tab-01">
+                    <span class="absolute top-0 left-0 w-full h-full opacity-0 transition-all group-[.active]:opacity-100 -z-1">
+                      <span class="absolute top-0 right-10.75 left-0 h-full bg-secondary-16 dark:bg-dark-6 rounded-tl-20"></span>
+                      <span class="absolute right-full bottom-0 w-5.25 h-5.25 translate-x-[0.5px] bg-secondary-16 dark:bg-dark-6 mask-tab-auth-l mask-full mask-no-repeat"></span>
+                      <span class="absolute top-0 right-0 w-10.75 h-10.75  bg-secondary-16 dark:bg-dark-6 mask-tab-auth-r mask-full mask-no-repeat"></span>
+                    </span>
+                    <span> login </span>
+                  </li>
+                  <li class="group p-3 pr-15 pb-3.25 pl-8.75 text-sm leading-4.5 font-normal text-secondary-5 relative cursor-pointer -mr-6 z-2 [&.active]:text-dark-2 dark:[&.active]:text-white" data-toggle="tab" data-target="#tab-02">
+                    <span class="absolute top-0 left-0 w-full h-full opacity-0 transition-all group-[.active]:opacity-100 -z-1">
+                      <span class="absolute top-0 right-10.75 left-0 h-full bg-secondary-16 dark:bg-dark-6 rounded-tl-20"></span>
+                      <span class="absolute right-full bottom-0 w-5.25 h-5.25 translate-x-[0.5px] bg-secondary-16 dark:bg-dark-6 mask-tab-auth-l mask-full mask-no-repeat"></span>
+                      <span class="absolute top-0 right-0 w-10.75 h-10.75  bg-secondary-16 dark:bg-dark-6 mask-tab-auth-r mask-full mask-no-repeat"></span>
+                    </span>
+                    <span> sign up </span>
+                  </li>
+                </ul>
+                <!-- End Tabs -->
+                <!-- End Tabs Contents -->
+                <div>
+                  <!-- Start Tab Content -->
+                  <div id="tab-01" class="active opacity-0 hidden transition-opacity [&.active]:block [&.active]:opacity-100">
+                    <form>
+                      <div class="bg-secondary-16 dark:bg-dark-6 pt-10.5 px-3 md:px-5 min-[1200px]:px-8 pb-10.75 md:rounded-20 max-md:-mx-3">
+                        <!-- Start Auth With Application -->
+                        <div class="flex gap-4 mb-9.5 max-sm:flex-col">
+                          <a href="#" class="group rounded-15 flex items-center justify-center bg-white/80 dark:bg-white/10 border border-white dark:border-dark-11 shadow-3 shadow-black/5 gap-2 text-13 from-40% font-normal text-secondary-5 dark:text-white capitalize transition-all sm:w-[calc(50%-8px)] grow sm:grow-0 shrink-0 basis-auto pt-5.25 px-3.5 min-[1200px]:px-4 pb-5 hover:bg-purple-2 hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="w-6 h-6 text-dark-2 dark:text-white transition-all group-hover:text-white">
+                              <path stroke="#C1E1DE" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="m21.4 12.9-4.5 2.3-3.2-3.2 3.2-3.2 4.5 2.2c.8.4.8 1.6 0 1.9Z"/>
+                              <path stroke="#C1E1DE" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M16.9 8.8 13.7 12l-9.6 9.6-.6.3c-.7.4-1.5-.2-1.5-1V3.1c0-.8.8-1.3 1.5-1l13.4 6.7Z"/>
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M16.9 15.2 4.1 21.6l9.6-9.6 3.2 3.2ZM13.7 12 4.1 2.4"/>
+                            </svg>
+                            <span> Sign in with Google </span>
+                          </a>
+                          <a href="#" class="group rounded-15 flex items-center justify-center bg-white/80 dark:bg-white/10 border border-white dark:border-dark-11 shadow-3 shadow-black/5 gap-2 text-13 from-40% font-normal text-secondary-5 dark:text-white capitalize transition-all sm:w-[calc(50%-8px)] grow sm:grow-0 shrink-0 basis-auto pt-5.25 px-3.5 min-[1200px]:px-4 pb-5 hover:bg-purple-2 hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="w-6 h-6 text-dark-2 dark:text-white transition-all group-hover:text-white">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5" d="M13.25 6.125V9.75h3.25c.25 0 .375.25.375.5l-.5 2.375c0 .125-.25.25-.375.25h-2.75V22H9.5v-9H7.375c-.25 0-.375-.125-.375-.375V10.25c0-.25.125-.375.375-.375H9.5V5.75C9.5 3.625 11.125 2 13.25 2h3.375c.25 0 .375.125.375.375v3c0 .25-.125.375-.375.375h-3c-.25 0-.375.125-.375.375Z"/>
+                            </svg>
+                            <span> Sign in with fasbook </span>
+                          </a>
+                        </div>
+                        <!-- End Auth With Application -->
+                        <!-- Start Or -->
+                        <div class="relative mb-8.5 z-2">
+                          <span class="absolute top-1/2 left-0 w-full h-px bg-white dark:bg-white/10 -z-1"></span>
+                          <span class="text-xs leading-3.75 font-normal text-black dark:text-white capitalize px-1 bg-secondary-16 dark:bg-dark-6 max-w-fit mx-auto block"> or </span>
+                        </div>
+                        <!-- End Or -->
+                        <div class="text-base leading-5 font-semibold text-dark-2 dark:text-white capitalize mb-10.75"> Please enter your information carefully </div>
+                        <div class="relative mb-6.75">
+                          <input type="text" name="username" id="username" class="w-full h-15.75 border border-white dark:border-white/5 rounded-[22px] bg-white/44 dark:bg-transparent outline-0 text-13 font-normal text-secondary-5 dark:text-white transition-all pr-4 pl-22.5 placeholder:capitalize focus:bg-white dark:focus:bg-white/2" placeholder="enter your username">
+                          <label for="username" class="absolute top-px bottom-px left-px w-15.5 bg-secondary-16 dark:bg-secondary-16/5 rounded-l-[22px] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="23" fill="none" viewBox="0 0 24 23" class="w-6 h-5.75 text-secondary-5">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.08 8.223v6.554c0 1.074-.6 2.07-1.57 2.617l-5.94 3.287c-.97.537-2.17.537-3.15 0l-5.94-3.287c-.97-.537-1.57-1.534-1.57-2.616V8.223c0-1.074.6-2.07 1.57-2.617l5.94-3.287a3.283 3.283 0 0 1 3.15 0l5.94 3.287c.97.547 1.57 1.534 1.57 2.617Z"/>
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 10.542c1.287 0 2.33-1 2.33-2.233S13.287 6.076 12 6.076c-1.287 0-2.33 1-2.33 2.233s1.043 2.233 2.33 2.233Zm4 5.424c0-1.725-1.79-3.124-4-3.124s-4 1.399-4 3.124"/>
+                            </svg>
+                          </label>
+                        </div>
+                        <div class="relative mb-10.75">
+                          <input type="password" name="password" id="password" class="w-full h-15.75 border border-white dark:border-white/5 rounded-[22px] bg-white/44 dark:bg-transparent outline-0 text-13 font-normal text-secondary-5 dark:text-white transition-all pr-4 pl-22.5 placeholder:capitalize focus:bg-white dark:focus:bg-white/2" placeholder="enter your password">
+                          <label for="password" class="absolute top-px bottom-px left-px w-15.5 bg-secondary-16 dark:bg-secondary-16/5 rounded-l-[22px] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="23" fill="none" viewBox="0 0 24 23" class="w-6 h-5.75 text-secondary-5">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.49 2.137 5.5 3.94c-1.15.412-2.09 1.715-2.09 2.884v7.12c0 1.132.78 2.617 1.73 3.297l4.3 3.077c1.41 1.015 3.73 1.015 5.14 0l4.3-3.077c.95-.68 1.73-2.165 1.73-3.296v-7.12c0-1.18-.94-2.483-2.09-2.895l-4.99-1.792c-.85-.297-2.21-.297-3.04 0Z"/>
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M12 11.98c1.105 0 2-.859 2-1.918 0-1.058-.895-1.916-2-1.916s-2 .858-2 1.916c0 1.059.895 1.917 2 1.917Zm0 0v2.874"/>
+                            </svg>
+                          </label>
+                        </div>
+                        <div class="flex items-center justify-between gap-2">
+                          <div class="text-sm leading-4.5 font-light text-secondary-5 capitalize"> You forgot your password ? </div>
+                          <a href="#" class="text-xs leading-3.75 font-light text-dark-2 dark:text-white underline capitalize transition-all hover:text-purple-2"> password recovery </a>
+                        </div>
+                      </div>
+                      <button type="submit" class="mt-8.25 mb-12.5 w-full flex items-center justify-between gap-2 rounded-[22px] rounded-tl-none bg-yellow-2 text-13 leading-5 font-normal text-black capitalize cursor-pointer py-5 px-8.25 transition-all hover:bg-purple-2 hover:text-white">
+                        Login to user account
+                        <svg xmlns="http://www.w3.org/2000/svg" width="41" height="24" fill="none" viewBox="0 0 41 24" class="w-10.25 h-6">
+                          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M31.43 1.93 37.5 8l-6.07 6.07M1 8h36"/>
+                        </svg>
+                      </button>
+                    </form>
+                  </div>
+                  <!-- End Tab Content -->
+                  <!-- Start Tab Content -->
+                  <div id="tab-02" class="opacity-0 hidden transition-opacity [&.active]:block [&.active]:opacity-100">
+                    <form>
+                      <div class="bg-secondary-16 dark:bg-dark-6 pt-10.5 px-3 md:px-5 min-[1200px]:px-8 pb-10.75 md:rounded-20 max-md:-mx-3">
+                        <div class="text-base leading-5 font-semibold text-dark-2 dark:text-white capitalize mb-10.75"> Please enter your information carefully </div>
+                        <div class="relative mb-6.75">
+                          <input type="text" name="username-re" id="username-re" class="w-full h-15.75 border border-white dark:border-white/5 rounded-[22px] bg-white/44 dark:bg-transparent outline-0 text-13 font-normal text-secondary-5 dark:text-white transition-all pr-4 pl-22.5 placeholder:capitalize focus:bg-white dark:focus:bg-white/2" placeholder="enter your username">
+                          <label for="username-re" class="absolute top-px bottom-px left-px w-15.5 bg-secondary-16 dark:bg-secondary-16/5 rounded-l-[22px] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="23" fill="none" viewBox="0 0 24 23" class="w-6 h-5.75 text-secondary-5">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.08 8.223v6.554c0 1.074-.6 2.07-1.57 2.617l-5.94 3.287c-.97.537-2.17.537-3.15 0l-5.94-3.287c-.97-.537-1.57-1.534-1.57-2.616V8.223c0-1.074.6-2.07 1.57-2.617l5.94-3.287a3.283 3.283 0 0 1 3.15 0l5.94 3.287c.97.547 1.57 1.534 1.57 2.617Z"/>
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 10.542c1.287 0 2.33-1 2.33-2.233S13.287 6.076 12 6.076c-1.287 0-2.33 1-2.33 2.233s1.043 2.233 2.33 2.233Zm4 5.424c0-1.725-1.79-3.124-4-3.124s-4 1.399-4 3.124"/>
+                            </svg>
+                          </label>
+                        </div>
+                        <div class="relative">
+                          <input type="password" name="password" id="password" class="w-full h-15.75 border border-white dark:border-white/5 rounded-[22px] bg-white/44 dark:bg-transparent outline-0 text-13 font-normal text-secondary-5 dark:text-white transition-all pr-4 pl-22.5 placeholder:capitalize focus:bg-white dark:focus:bg-white/2" placeholder="enter your password">
+                          <label for="password" class="absolute top-px bottom-px left-px w-15.5 bg-secondary-16 dark:bg-secondary-16/5 rounded-l-[22px] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="23" fill="none" viewBox="0 0 24 23" class="w-6 h-5.75 text-secondary-5">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.49 2.137 5.5 3.94c-1.15.412-2.09 1.715-2.09 2.884v7.12c0 1.132.78 2.617 1.73 3.297l4.3 3.077c1.41 1.015 3.73 1.015 5.14 0l4.3-3.077c.95-.68 1.73-2.165 1.73-3.296v-7.12c0-1.18-.94-2.483-2.09-2.895l-4.99-1.792c-.85-.297-2.21-.297-3.04 0Z"/>
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M12 11.98c1.105 0 2-.859 2-1.918 0-1.058-.895-1.916-2-1.916s-2 .858-2 1.916c0 1.059.895 1.917 2 1.917Zm0 0v2.874"/>
+                            </svg>
+                          </label>
+                        </div>
+                      </div>
+                      <button type="submit" class="mt-8.25 mb-12.5 w-full flex items-center justify-between gap-2 rounded-[22px] rounded-tl-none bg-yellow-2 text-13 leading-5 font-normal text-black capitalize cursor-pointer py-5 px-8.25 transition-all hover:bg-purple-2 hover:text-white">
+                        Sign Up
+                        <svg xmlns="http://www.w3.org/2000/svg" width="41" height="24" fill="none" viewBox="0 0 41 24" class="w-10.25 h-6">
+                          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M31.43 1.93 37.5 8l-6.07 6.07M1 8h36"/>
+                        </svg>
+                      </button>
+                    </form>
+                  </div>
+                  <!-- End Tab Content -->
+                </div>
+                <!-- End Tabs Contents -->
+              </div>
+              <div class="text-13 leading-5.75 font-normal text-center text-secondary-5 capitalize"> Lorem ipsum dolor sit amet, consectetur adipiscing  </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-1/2 grow-0 shrink-0 basis-auto px-2.5 absolute top-0 right-0 bottom-0 hidden lg:block">
+          <img src="./assets/images/other/auth.png" alt="auth" width="705" height="1058" class="block w-full h-full rounded-[22px]">
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./assets/js/jquery-3.7.1.min.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+@theme {
+  /* Defaults Value */
+  --color-*: initial;
+  --shadow-*: initial;
+  --default-transition-timing-function: ease-in-out;
+  --default-transition-duration: 300ms;
+  /* Defaults Value */
+  /* Colors */
+  --color-document: var(--bg-document);
+  --color-default: #ee273a;
+  --color-danger: #ee273a;
+  --color-danger-2: #e71111;
+  --color-dark: #040414;
+  --color-dark-2: #040404;
+  --color-dark-3: #292d32;
+  --color-dark-4: #0e0637;
+  --color-dark-5: #14151b;
+  --color-dark-6: #23273b;
+  --color-dark-7: #23273b;
+  --color-dark-8: #212027;
+  --color-dark-9: #141316;
+  --color-dark-10: #19181b;
+  --color-dark-11: #212223;
+  --color-dark-12: #06031c;
+  --color-dark-13: #110e24;
+  --color-dark-14: #1e1e2d;
+  --color-dark-15: #0f0c25;
+  --color-dark-16: #0f0f2d;
+  --color-dark-17: #101010;
+  --color-dark-18: #1D1D1D;
+  --color-dark-19: #404845;
+  --color-dark-20: #181928;
+  --color-dark-21: #13141F;
+  --color-secondary: #a4a8ba;
+  --color-secondary-2: #696d81;
+  --color-secondary-3: #9ea2b4;
+  --color-secondary-4: #ebebeb;
+  --color-secondary-5: #5f7086;
+  --color-secondary-6: #545454;
+  --color-secondary-7: #f5f8fd;
+  --color-secondary-8: #545559;
+  --color-secondary-9: #7f7f88;
+  --color-secondary-10: #5d5e62;
+  --color-secondary-11: #617288;
+  --color-secondary-12: #b3b3b3;
+  --color-secondary-13: #8B9685;
+  --color-secondary-14: #CFDBE7;
+  --color-secondary-15: #EDF1F4;
+  --color-secondary-16: #F2F6F6;
+  --color-light: #f8f8fa;
+  --color-light-2: #fafafa;
+  --color-light-3: #f1f3f5;
+  --color-light-4: #fbfbfd;
+  --color-light-5: #ebf1f9;
+  --color-light-6: #d6daeb;
+  --color-light-7: #f5f7ff;
+  --color-light-8: #c5d2e3;
+  --color-light-9: #f5f5f5;
+  --color-light-10: #f3f6fd;
+  --color-light-11: #f3f5f7;
+  --color-light-12: #f6fff1;
+  --color-light-13: #EFF1F2;
+  --color-light-14: #B3B4B3;
+  --color-light-15: #FAFBFC;
+  --color-light-16: #F2FBED;
+  --color-success: #5cd88a;
+  --color-success-2: #00935e;
+  --color-success-3: #63ec02;
+  --color-success-4: #086A5A;
+  --color-success-5: #34746E;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-info: #cae7ea;
+  --color-blue: #003cff;
+  --color-yellow: #faca20;
+  --color-yellow-2: #F7FF9D;
+  --color-purple: #A398DF;
+  --color-purple-2: #AC79F3;
+  --color-mix-body: rgba(255, 255, 255, 0.2);
+  --color-mix-body-border: #fff;
+  /* Colors */
+  /* Font Family */
+  --font-*: initial;
+  --font-plus-jakarta-sans: "PlusJakartaSansVF";
+  --font-clash: "Clash Display";
+  /* Font Family */
+  /* Font Size */
+  --text-9: 9px;
+  --text-10: 10px;
+  --text-11: 11px;
+  --text-13: 13px;
+  --text-15: 15px;
+  --text-17: 17px;
+  /* Font Size */
+  /* Border Radius */
+  --radius-5: 5px;
+  --radius-9: 9px;
+  --radius-10: 10px;
+  --radius-13: 13px;
+  --radius-15: 15px;
+  --radius-17: 17px;
+  --radius-20: 20px;
+  --radius-25: 25px;
+  --radius-40: 40px;
+  --radius-inherit: inherit;
+  /* Border Radius */
+}
+
+.dark {
+  --color-default: #cae7ea;
+  --color-mix-body: rgba(15, 15, 29, 0.5);
+  --color-mix-body-border: rgba(255, 255, 255, .07);
+}
+
+[class^="dark\:"],
+[class*=" dark\:"] {
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out,
+    opacity 0.3s ease-in-out;
+}
+
+
+body {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Clash Display' !important;
+  text-transform: capitalize !important;
+}
+
+
+p {
+  font-family: 'PlusJakartaSansVF';
+  line-height: 30px;
+}

@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'PlusJakartaSansVF';
+  src: url('../fonts/Plus_Jakarta_Sans/PlusJakartaSans-VariableFont_wght.ttf') format('truetype-variations'),
+    url('../fonts/Plus_Jakarta_Sans/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
