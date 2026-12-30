@@ -2,6 +2,10 @@
 
 A free admin dashboard template built with **Tailwind CSS v4**. Twelve HTML pages, light and dark mode, responsive sidebar layout. No build step is needed to use it: open `index.html` in a browser.
 
+**[Live demo](https://powerphp-net.github.io/panelo-lite/)**
+
+![Panelo Lite dashboard in dark mode](screenshot.jpg)
+
 Panelo Lite is the free edition of [Panelo](https://powerphp.net/products/panelo-tailwindcss-complete-admin-dashboard-template), a Tailwind CSS admin dashboard template by [PowerPHP](https://powerphp.net).
 
 ## Pages
